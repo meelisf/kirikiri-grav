@@ -16,6 +16,12 @@ RUN apt-get update && apt-get install -y \
 # 2. Kasutame production seadeid
 RUN mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 
+# Üleslaadimise piirid: telefonipilt on 3–8 MB (vaikimisi 2M lõi admin2-s 422).
+# Grav-i pool: system.yaml upload_limit (20 MiB) peab nendega klappima.
+# memory_limit 256M: 24 MP pildi vähendamine GD-ga vajab ~100 MB.
+RUN printf 'upload_max_filesize = 20M\npost_max_size = 25M\nmemory_limit = 256M\n' \
+    > "$PHP_INI_DIR/conf.d/uploads.ini"
+
 # 3. SEADISTAME APACHE JOOKSMA MITTE-ROOT KASUTAJANA
 # Muudame Apache pordi 80 -> 8080 (sest tavakasutaja ei saa porti 80 avada)
 RUN sed -i 's/Listen 80/Listen 8080/' /etc/apache2/ports.conf && \
