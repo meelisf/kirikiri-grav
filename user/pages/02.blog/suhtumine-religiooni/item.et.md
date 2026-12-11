@@ -14,7 +14,7 @@ media_order: 'Screenshot from 2026-01-04 18-09-30.png,comparison_counts.png,comp
 image: 'Screenshot from 2026-01-04 18-09-30.png'
 ---
 
-Aastavahetusel tekkis vaidlus, et milline on ikkagi eestlaste suhtumine religiooni ja religioossetesse teemadesse. Lõpuks tundus, et ei jää midagi muud üle kui tuleb ette võtta mingi analüüs. Lasin LLM-il kirjutada kraapija ning alla laadida viimase 10 aasta ERR-i arvamusartiklid (kokku ca 80Mb materjali), märksõnade abil välja filtreerida artiklid, kus mainitakse religioosseid teemasid (5556 artiklit) ning siis lasta järgmisel LLM-il analüüsida sentimenti (Gemini 3 Flash mudeliga).
+Aastavahetusel tekkis siin vaidlus, et milline on ikkagi eestlaste suhtumine religiooni ja religioossetesse teemadesse. Lõpuks tundus, et ei jää midagi muud üle kui tuleb ette võtta mingi analüüs. Lasin LLM-il kirjutada kraapija ning alla laadida viimase 10 aasta ERR-i arvamusartiklid (kokku ca 80Mb materjali), märksõnade abil välja filtreerida artiklid, kus mainitakse religioosseid teemasid (5556 artiklit) ning siis lasta järgmisel LLM-il analüüsida sentimenti (Gemini 3 Flash mudeliga).
 
 LLM analüüs on hetkeseisuga tehtud aastate 2015-2018 kohta. Kogu andmestikust on aga näha, et ERR on hakanud rohkem arvamusartikleid avaldama (või on hakanud inimesed neid lihtsalt rohkem kirjutama) – 2018. aastal toimus märgatav hüpe:
 
